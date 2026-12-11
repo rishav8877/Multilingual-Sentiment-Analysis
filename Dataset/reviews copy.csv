@@ -1,0 +1,25 @@
+text,sentiment
+"This product is amazing",Positive
+"I love this service",Positive
+"बहुत अच्छा प्रोडक्ट है",Positive
+"मुझे यह बहुत पसंद आया",Positive
+"Excellent experience",Positive
+"Very happy with the purchase",Positive
+"यह शानदार है",Positive
+"Great quality and fast delivery",Positive
+"Very bad product",Negative
+"I hate this service",Negative
+"यह बहुत खराब है",Negative
+"मुझे बिल्कुल पसंद नहीं आया",Negative
+"Terrible experience",Negative
+"Poor quality",Negative
+"पैसे बर्बाद हो गए",Negative
+"Not worth buying",Negative
+"The product is okay",Neutral
+"Average experience",Neutral
+"यह सामान्य है",Neutral
+"Nothing special",Neutral
+"Delivery was on time",Neutral
+"It's neither good nor bad",Neutral
+"ठीक-ठाक है",Neutral
+"Product is as described",Neutral

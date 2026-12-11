@@ -1,0 +1,325 @@
+﻿text,sentiment
+This product is amazing,Positive
+I love this service,Positive
+बहुत अच्छा प्रोडक्ट है,Positive
+मुझे यह बहुत पसंद आया,Positive
+Excellent experience,Positive
+Very happy with the purchase,Positive
+यह शानदार है,Positive
+Great quality and fast delivery,Positive
+Very bad product,Negative
+I hate this service,Negative
+यह बहुत खराब है,Negative
+मुझे बिल्कुल पसंद नहीं आया,Negative
+Terrible experience,Negative
+Poor quality,Negative
+पैसे बर्बाद हो गए,Negative
+Not worth buying,Negative
+The product is okay,Neutral
+Average experience,Neutral
+यह सामान्य है,Neutral
+Nothing special,Neutral
+Delivery was on time,Neutral
+It's neither good nor bad,Neutral
+ठीक-ठाक है,Neutral
+Product is as described,Neutral
+I am extremely happy with this product,Positive
+The quality is excellent,Positive
+Wonderful customer service,Positive
+मुझे यह प्रोडक्ट बहुत अच्छा लगा,Positive
+इसकी क्वालिटी बहुत बढ़िया है,Positive
+यह खरीदकर मुझे खुशी हुई,Positive
+I am disappointed with this product,Negative
+The service was very poor,Negative
+इसका अनुभव बहुत खराब रहा,Negative
+मुझे यह सामान बिल्कुल पसंद नहीं आया,Negative
+Absolutely loved the experience,Positive
+Fast delivery and great quality,Positive
+यह बहुत ही शानदार सामान है,Positive
+सेवा से मैं बहुत खुश हूँ,Positive
+काफी अच्छा अनुभव रहा,Positive
+I regret buying this product,Negative
+Worst product I have ever purchased,Negative
+डिलीवरी बहुत देर से हुई,Negative
+इसकी क्वालिटी बिल्कुल बेकार है,Negative
+मेरा अनुभव निराशाजनक रहा,Negative
+The product works perfectly,Positive
+Excellent value for money,Positive
+यह खरीदना मेरे लिए अच्छा फैसला था,Positive
+मुझे इसकी सर्विस पसंद आई,Positive
+बहुत ही बेहतरीन अनुभव,Positive
+I am not satisfied with the purchase,Negative
+The product stopped working,Negative
+मुझे खराब सामान मिला,Negative
+सेवा बहुत निराशाजनक थी,Negative
+यह पैसे की बर्बादी है,Negative
+Really impressed with the quality,Positive
+Customer support was very helpful,Positive
+इसका इस्तेमाल करके अच्छा लगा,Positive
+उत्पाद की गुणवत्ता शानदार है,Positive
+मैं इस खरीदारी से खुश हूँ,Positive
+Completely disappointed with the service,Negative
+The item was damaged,Negative
+उत्पाद उम्मीद के मुताबिक नहीं निकला,Negative
+मुझे इस खरीदारी पर पछतावा है,Negative
+बहुत खराब ग्राहक सेवा,Negative
+The product is average,Neutral
+Service was neither good nor bad,Neutral
+मेरा अनुभव सामान्य रहा,Neutral
+प्रोडक्ट ठीक-ठाक है,Neutral
+इसमें कुछ खास नहीं है,Neutral
+The delivery was acceptable,Neutral
+उत्पाद सामान्य गुणवत्ता का है,Neutral
+Everything was as expected,Neutral
+मुझे कोई विशेष अंतर नहीं लगा,Neutral
+The service was satisfactory,Neutral
+The product quality is disappointing,Negative
+मुझे इस सेवा से परेशानी हुई,Negative
+The product arrived as expected,Neutral
+इसका प्रदर्शन सामान्य है,Neutral
+The service was acceptable,Neutral
+प्रोडक्ट का रंग ठीक है,Neutral
+I have no strong opinion about it,Neutral
+यह सामान्य रूप से काम करता है,Neutral
+The packaging was average,Neutral
+मुझे इससे कोई खास फर्क नहीं पड़ा,Neutral
+The product meets basic requirements,Neutral
+इसकी कीमत और गुणवत्ता सामान्य है,Neutral
+"Overall, the experience was ordinary",Neutral
+यह प्रोडक्ट बहुत शानदार है,Positive
+मुझे यह सामान बहुत अच्छा लगा,Positive
+इसकी सेवा बेहतरीन है,Positive
+मैं इस उत्पाद से संतुष्ट हूँ,Positive
+खरीदारी का अनुभव बहुत अच्छा रहा,Positive
+मुझे यह बिल्कुल पसंद नहीं आया,Negative
+यह सामान बहुत घटिया है,Negative
+इसकी गुणवत्ता बेहद खराब है,Negative
+मैं इस सेवा से परेशान हूँ,Negative
+यह खरीदारी निराशाजनक रही,Negative
+यह प्रोडक्ट सामान्य है,Neutral
+इसकी गुणवत्ता ठीक-ठाक है,Neutral
+सेवा का अनुभव साधारण रहा,Neutral
+इसमें कोई खास बात नहीं है,Neutral
+यह सामान औसत दर्जे का है,Neutral
+This product is extremely disappointing,Negative
+I received a completely damaged item,Negative
+The quality is worse than expected,Negative
+I am unhappy with this purchase,Negative
+The product stopped working after one day,Negative
+Customer support was very rude,Negative
+My money was wasted on this product,Negative
+The delivery service was terrible,Negative
+I would never recommend this product,Negative
+The item does not work properly,Negative
+This was a very frustrating experience,Negative
+The product quality is extremely poor,Negative
+I regret choosing this brand,Negative
+The service was disappointing,Negative
+The packaging was badly damaged,Negative
+This product failed to meet my expectations,Negative
+I had a very unpleasant experience,Negative
+The item is not worth the price,Negative
+The product arrived broken,Negative
+I am completely dissatisfied with the service,Negative
+This is the worst purchase I have made,Negative
+The product is faulty and unreliable,Negative
+The seller did not respond to my complaint,Negative
+I faced many problems while using it,Negative
+The product quality is unacceptable,Negative
+The service took too long to respond,Negative
+I am disappointed with the overall experience,Negative
+This product is not useful at all,Negative
+The item was missing important parts,Negative
+I had a bad experience with this purchase,Negative
+यह प्रोडक्ट बहुत ही खराब निकला,Negative
+मुझे यह सामान बिल्कुल अच्छा नहीं लगा,Negative
+इसकी गुणवत्ता बहुत घटिया है,Negative
+मेरा पैसा पूरी तरह बर्बाद हो गया,Negative
+डिलीवरी का अनुभव बहुत खराब रहा,Negative
+यह सामान काम ही नहीं करता,Negative
+ग्राहक सेवा से मुझे बहुत परेशानी हुई,Negative
+मैं इस खरीदारी से बिल्कुल खुश नहीं हूँ,Negative
+यह उत्पाद उम्मीद से काफी खराब है,Negative
+मुझे टूटा हुआ सामान मिला,Negative
+इसकी कीमत के हिसाब से गुणवत्ता खराब है,Negative
+इस सेवा ने मुझे बहुत निराश किया,Negative
+यह खरीदना मेरी गलती थी,Negative
+उत्पाद बार-बार बंद हो जाता है,Negative
+मुझे इस ब्रांड पर भरोसा नहीं रहा,Negative
+सामान की पैकिंग खराब थी,Negative
+यह उत्पाद किसी काम का नहीं है,Negative
+मुझे बहुत खराब अनुभव हुआ,Negative
+इसकी सर्विस बिल्कुल संतोषजनक नहीं थी,Negative
+मैं इस सामान से परेशान हो गया हूँ,Negative
+यह उत्पाद जल्दी खराब हो गया,Negative
+मेरी शिकायत का कोई जवाब नहीं मिला,Negative
+यह सामान पैसे के लायक नहीं है,Negative
+इसकी बनावट बहुत कमजोर है,Negative
+मुझे इस सेवा से निराशा हुई,Negative
+यह खरीदारी मेरे लिए नुकसानदायक रही,Negative
+उत्पाद में कई तरह की समस्याएँ हैं,Negative
+इसका इस्तेमाल करना बहुत मुश्किल है,Negative
+मुझे गलत सामान भेजा गया,Negative
+यह बिल्कुल वैसा नहीं है जैसा बताया गया था,Negative
+इसकी गुणवत्ता दिन-ब-दिन खराब हो रही है,Negative
+मैं इस उत्पाद की सिफारिश नहीं करूँगा,Negative
+सेवा मिलने में बहुत देर हुई,Negative
+यह सामान मेरी उम्मीदों पर खरा नहीं उतरा,Negative
+इसकी कार्यक्षमता बहुत खराब है,Negative
+यह अनुभव बेहद निराशाजनक रहा,Negative
+The product is neither good nor bad,Neutral
+The item works as described,Neutral
+The quality is average for the price,Neutral
+I have no strong opinion about this product,Neutral
+The service was acceptable,Neutral
+The delivery arrived within the expected time,Neutral
+The product has some ordinary features,Neutral
+It performs basic functions,Neutral
+The packaging was standard,Neutral
+The product is similar to other available options,Neutral
+My experience was neither positive nor negative,Neutral
+The item is okay for regular use,Neutral
+The quality is reasonable,Neutral
+The product has average performance,Neutral
+The service was neither fast nor slow,Neutral
+It meets the minimum requirements,Neutral
+The product looks fairly ordinary,Neutral
+The price is close to similar products,Neutral
+The item has both advantages and disadvantages,Neutral
+The delivery process was normal,Neutral
+I do not have any particular complaint,Neutral
+The product is suitable for basic needs,Neutral
+The experience was quite ordinary,Neutral
+The material feels standard,Neutral
+The product offers common features,Neutral
+The service was provided as expected,Neutral
+The item is available in several sizes,Neutral
+The quality is neither excellent nor poor,Neutral
+It works sometimes as expected,Neutral
+The product has a simple design,Neutral
+यह प्रोडक्ट सामान्य गुणवत्ता का है,Neutral
+इस सामान का प्रदर्शन औसत है,Neutral
+सेवा का अनुभव सामान्य रहा,Neutral
+यह उत्पाद न अच्छा है न खराब,Neutral
+इसकी कीमत बाजार के हिसाब से ठीक है,Neutral
+सामान सामान्य समय पर पहुँच गया,Neutral
+इसमें साधारण सुविधाएँ दी गई हैं,Neutral
+यह रोजमर्रा के उपयोग के लिए ठीक है,Neutral
+इसकी बनावट सामान्य है,Neutral
+मुझे इससे कोई खास फर्क महसूस नहीं हुआ,Neutral
+उत्पाद का आकार सामान्य है,Neutral
+इसका इस्तेमाल करना आसान है,Neutral
+इसकी गुणवत्ता ठीक-ठाक है,Neutral
+सेवा समय पर उपलब्ध हुई,Neutral
+यह सामान अपनी श्रेणी जैसा ही है,Neutral
+इस उत्पाद में सामान्य सुविधाएँ हैं,Neutral
+इसकी कीमत बहुत ज्यादा या कम नहीं है,Neutral
+मेरा अनुभव साधारण रहा,Neutral
+यह उत्पाद सामान्य जरूरतें पूरी करता है,Neutral
+इसकी पैकिंग ठीक थी,Neutral
+उत्पाद का रंग वैसा ही है जैसा बताया गया था,Neutral
+इसमें कुछ अच्छी और कुछ सामान्य बातें हैं,Neutral
+इसका प्रदर्शन उम्मीद के अनुसार रहा,Neutral
+यह सामान सामान्य रूप से काम करता है,Neutral
+इसकी गुणवत्ता औसत दर्जे की है,Neutral
+सेवा में कोई विशेष बात नहीं थी,Neutral
+इसका डिजाइन काफी साधारण है,Neutral
+यह उत्पाद बाजार के दूसरे सामान जैसा है,Neutral
+मुझे इस उत्पाद से कोई विशेष शिकायत नहीं है,Neutral
+इसका उपयोग सामान्य है,Neutral
+डिलीवरी की प्रक्रिया सामान्य रही,Neutral
+यह सामान ठीक-ठाक स्थिति में मिला,Neutral
+इसकी कार्यक्षमता सामान्य है,Neutral
+यह उत्पाद साधारण जरूरतों के लिए है,Neutral
+इसकी कीमत और गुणवत्ता सामान्य हैं,Neutral
+मुझे यह उत्पाद बहुत पसंद आया,Positive
+This is an excellent product,Positive
+The quality is outstanding,Positive
+I am very happy with this purchase,Positive
+The delivery was faster than expected,Positive
+Customer service was extremely helpful,Positive
+This product works perfectly,Positive
+I would highly recommend this item,Positive
+The packaging was excellent,Positive
+This is great value for money,Positive
+I am completely satisfied with the product,Positive
+The item exceeded my expectations,Positive
+The product is reliable and easy to use,Positive
+I had a wonderful shopping experience,Positive
+The design is beautiful and practical,Positive
+The service was quick and professional,Positive
+This is one of my best purchases,Positive
+The product quality is impressive,Positive
+I am glad I chose this brand,Positive
+The item arrived in perfect condition,Positive
+The product is worth every penny,Positive
+The seller was very supportive,Positive
+I am impressed by its performance,Positive
+The product is durable and useful,Positive
+This purchase was a great decision,Positive
+The overall experience was fantastic,Positive
+The product is better than expected,Positive
+The service was excellent throughout,Positive
+I absolutely love this product,Positive
+The item is comfortable and convenient,Positive
+यह प्रोडक्ट बहुत शानदार है,Positive
+मुझे यह सामान बहुत अच्छा लगा,Positive
+इसकी गुणवत्ता बेहतरीन है,Positive
+मैं इस खरीदारी से बहुत खुश हूँ,Positive
+सेवा का अनुभव शानदार रहा,Positive
+यह उत्पाद मेरी उम्मीदों से बेहतर है,Positive
+इसकी पैकिंग बहुत अच्छी थी,Positive
+मुझे यह उत्पाद खरीदकर खुशी हुई,Positive
+यह सामान बहुत उपयोगी है,Positive
+इसकी कीमत के हिसाब से गुणवत्ता अच्छी है,Positive
+डिलीवरी बहुत जल्दी हो गई,Positive
+ग्राहक सेवा बहुत सहयोगी थी,Positive
+यह उत्पाद आसानी से काम करता है,Positive
+मैं इस ब्रांड की सिफारिश करूँगा,Positive
+इसका डिजाइन बहुत आकर्षक है,Positive
+मुझे इस सामान का प्रदर्शन पसंद आया,Positive
+यह खरीदारी मेरे लिए अच्छा फैसला था,Positive
+उत्पाद की गुणवत्ता शानदार है,Positive
+मैं इसकी सेवा से संतुष्ट हूँ,Positive
+यह सामान उम्मीद से बेहतर निकला,Positive
+इसका इस्तेमाल करना बहुत सुविधाजनक है,Positive
+मुझे बहुत अच्छा अनुभव मिला,Positive
+इसकी बनावट मजबूत और टिकाऊ है,Positive
+यह उत्पाद पैसे के पूरे लायक है,Positive
+सेवा बहुत तेज और अच्छी थी,Positive
+मैं इस उत्पाद से पूरी तरह संतुष्ट हूँ,Positive
+इसकी कार्यक्षमता बहुत अच्छी है,Positive
+यह सामान मेरी जरूरतों के लिए बिल्कुल सही है,Positive
+मुझे इसकी गुणवत्ता काफी पसंद आई,Positive
+यह उत्पाद खरीदना एक अच्छा निर्णय था,Positive
+इसकी पैकिंग और डिलीवरी दोनों अच्छी थीं,Positive
+मैं इस खरीदारी से संतुष्ट हूँ,Positive
+यह सामान बहुत बढ़िया काम करता है,Positive
+कुल मिलाकर मेरा अनुभव बहुत अच्छा रहा,Positive
+यह उत्पाद दूसरों के मुकाबले बेहतर है,Positive
+The product is excellent and useful,Positive
+यह उत्पाद सामान्य रूप से उपयोगी है,Neutral
+This product is absolutely amazing,Positive
+I had an amazing experience,Positive
+The service was wonderful,Positive
+Amazing quality and excellent performance,Positive
+This is a fantastic shopping experience,Positive
+I really love this excellent service,Positive
+This product is terrible,Negative
+I had a horrible experience,Negative
+The product quality is very poor,Negative
+I am extremely unhappy with this purchase,Negative
+This product works very badly,Negative
+A completely frustrating experience,Negative
+I really dislike this poor service,Negative
+This product is fairly average,Neutral
+My experience was ordinary,Neutral
+The service was neither good nor bad,Neutral
+The product quality is acceptable,Neutral
+I have no strong opinion about this purchase,Neutral
+The product works as expected,Neutral
+The shopping experience was normal,Neutral
+This service is satisfactory,Neutral
+The product is extremely disappointing,Negative
+This is an outstanding and amazing product,Positive
+I am delighted with this wonderful product,Positive
